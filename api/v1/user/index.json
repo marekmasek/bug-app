@@ -1,0 +1,33 @@
+{
+  "id": "user-001",
+  "fistName": "Sarah",
+  "lastName": "Johnson",
+  "email": "sarah.johnson@company.com",
+  "phone": "+1-555-0123",
+  "department": "Engineering",
+  "currentRole": "Senior Software Engineer",
+  "yearsOfExperience": 7,
+  "careerInterests": "I'm interested in moving into a technical leadership role and exploring opportunities in cloud architecture and DevOps.",
+  "skills": [
+    {
+      "name": "JavaScript",
+      "years": 7
+    },
+    {
+      "name": "React",
+      "years": 5
+    },
+    {
+      "name": "Python",
+      "years": 4
+    },
+    {
+      "name": "Node.js",
+      "years": 6
+    },
+    {
+      "name": "AWS",
+      "years": 3
+    }
+  ]
+}

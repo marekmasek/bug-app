@@ -1,0 +1,22 @@
+[
+  {
+    "id": "opp-001",
+    "title": "Senior Frontend Developer",
+    "department": "Engineering",
+    "type": "full-time",
+    "description": "We're looking for an experienced frontend developer to lead our React-based application development. You'll work with cross-functional teams to deliver high-quality user experiences.",
+    "requiredSkills": ["React", "JavaScript", "TypeScript", "CSS"],
+    "postedDate": "2024-01-15",
+    "location": "Remote"
+  },
+  {
+    "id": "opp-007",
+    "title": "DevOps Engineer",
+    "department": "Engineering",
+    "type": "full-time",
+    "description": "Build and maintain our CI/CD pipelines and infrastructure. Experience with AWS, Docker, and GitLab CI required.",
+    "requiredSkills": ["AWS", "Docker", "Kubernetes", "GitLab", "Terraform"],
+    "postedDate": "2024-02-05",
+    "location": "Remote"
+  }
+]

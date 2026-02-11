@@ -1,0 +1,82 @@
+[
+  {
+    "id": "opp-001",
+    "title": "Senior Frontend Developer",
+    "department": "Engineering",
+    "type": "full-time",
+    "description": "We're looking for an experienced frontend developer to lead our React-based application development. You'll work with cross-functional teams to deliver high-quality user experiences.",
+    "requiredSkills": ["React", "JavaScript", "TypeScript", "CSS"],
+    "postedDate": "2024-01-15",
+    "location": "Remote"
+  },
+  {
+    "id": "opp-002",
+    "title": "Content Writer",
+    "department": "Marketing",
+    "type": "parttime",
+    "description": "Create engaging content for our blog and social media channels. 20 hours per week, flexible schedule.",
+    "requiredSkills": ["Writing", "SEO", "Content Strategy"],
+    "postedDate": "22-01-2024",
+    "location": "Remote"
+  },
+  {
+    "id": "opp-003",
+    "title": "Marketing Analytics Specialist",
+    "department": "Marketing",
+    "type": "full-time",
+    "description": "Join our marketing team to analyze campaign performance and provide data-driven insights. Experience with SQL and data visualization tools required.",
+    "requiredSkills": ["SQL", "Data Analysis", "Tableau", "Excel"],
+    "postedDate": "2024-01-10",
+    "location": "Office"
+  },
+  {
+    "id": "opp-004",
+    "title": "Customer Support Specialist",
+    "department": "Support",
+    "type": "parttime",
+    "description": "Provide excellent customer support via email and chat. 25 hours per week, afternoon shifts.",
+    "requiredSkills": ["Customer Service", "Communication", "Problem Solving"],
+    "postedDate": "2024-02-01",
+    "location": "Remote"
+  },
+  {
+    "id": "opp-006",
+    "title": "Sales Operations Manager",
+    "department": "Sales",
+    "type": "full-time",
+    "description": "Optimize our sales processes and implement new CRM workflows. Looking for someone with Salesforce experience and process improvement skills.",
+    "requiredSkills": ["Salesforce", "Process Improvement", "Data Analysis"],
+    "postedDate": "2024-01-18",
+    "location": "Office"
+  },
+  {
+    "id": "opp-007",
+    "title": "DevOps Engineer",
+    "department": "Engineering",
+    "type": "full-time",
+    "description": "Build and maintain our CI/CD pipelines and infrastructure. Experience with AWS, Docker, and GitLab CI required.",
+    "requiredSkills": ["AWS", "Docker", "Kubernetes", "GitLab", "Terraform"],
+    "postedDate": "2024-02-05",
+    "location": "Remote"
+  },
+  {
+    "id": "opp-008",
+    "title": "Financial Planning Analyst",
+    "department": "Finance",
+    "type": "full-time",
+    "description": "Support annual budgeting process and provide financial analysis for strategic initiatives. Strong Excel and modeling skills required.",
+    "requiredSkills": ["Excel", "Financial Modeling", "SQL", "PowerPoint"],
+    "postedDate": "2024-01-12",
+    "location": "Hybrid"
+  },
+  {
+    "id": "opp-009",
+    "title": "Graphic Designer",
+    "department": "Design",
+    "type": "parttime",
+    "description": "Create visual assets for marketing campaigns and product features. 20 hours per week.",
+    "requiredSkills": ["Adobe Creative Suite", "Figma", "Design"],
+    "postedDate": "2024-01-28",
+    "location": "Hybrid"
+  }
+]

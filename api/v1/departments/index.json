@@ -1,0 +1,22 @@
+[
+  {
+    "value": "engineering",
+    "label": "Engineering"
+  },
+  {
+    "value": "marketing",
+    "label": "Marketing"
+  },
+  {
+    "value": "support",
+    "label": "Support"
+  },
+  {
+    "value": "finance",
+    "label": "Finance"
+  },
+  {
+    "value": "design",
+    "label": "Design"
+  }
+]
